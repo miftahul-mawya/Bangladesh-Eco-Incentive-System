@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bangladesh Eco–Incentive System</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#fef9f4;
+    color:#333;
+}
+header{
+    background:#a8dadc;
+    color:#1d3557;
+    padding:25px 15px;
+    text-align:center;
+    border-bottom:2px solid #457b9d;
+}
+h1,h2,h3{margin:15px 0;}
+section{
+    max-width:800px;
+    margin:20px auto;
+    background:#f1faee;
+    padding:25px 20px;
+    border-radius:12px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    text-align:left;
+}
+ul{margin:10px 0 10px 20px;}
+li{margin:8px 0;}
+.card{
+    padding:15px;
+    margin:15px 0;
+    background:#f0fff4;        /* very light green background */
+    border-left:6px solid #7ed957; /* leaf green border */
+    border-radius:8px;
+}
+.highlight{
+    background:#e6f9e8;        /* soft mint green */
+    padding:15px;
+    border-left:6px solid #56c05d; /* darker green border */
+    border-radius:8px;
+    margin:15px 0;
+    text-align:left;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    background:#a8dadc;
+    color:#1d3557;
+    margin-top:20px;
+    border-top:2px solid #457b9d;
+}
+input, select, button, textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #888;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+button{
+    cursor:pointer;
+    background:#56c05d;        /* main button green */
+    color:white;
+    border:none;
+    transition:0.3s;
+}
+button:hover{
+    background:#4aa14f;        /* slightly darker green on hover */
+} 
+.msg{color:green; font-weight:bold;}
+.hide{display:none;}
+nav{
+    max-width:800px;
+    margin:20px auto;
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+}
+nav button{width:auto; padding:8px 15px;}
+a{color:#2a9d8f; text-decoration:none;}
+a:hover{text-decoration:underline;}
+label{font-weight:bold;}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Bangladesh Eco–Incentive System</h1>
+    <p>An innovative platform using AI, IoT, GPS, and smart meters to verify eco-friendly actions and reward citizens based on their Eco-Score.</p>
+</header>
+
+<nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('login')">Login</button>
+    <button onclick="showSection('signup')">Signup</button>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+    <h2>Introduction</h2>
+    <p>The Bangladesh Eco-Incentive System is a modern, technology-based initiative. Citizens can perform eco-friendly actions such as tree planting, plastic recycling, and saving electricity/gas. Each action is converted into an Eco-Score, which gives citizens various rewards.</p>
+
+    <h2>Core Environmental Challenges</h2>
+    <div class="card">
+        <h3>Plastic Pollution</h3>
+        <p>Plastic waste is increasing. Recycling processes are not structured, and citizens receive no incentives, resulting in environmental pollution.</p>
+    </div>
+    <div class="card">
+        <h3>Loss of Green Cover</h3>
+        <p>Urban tree cutting is rising, but there is no central system to track or verify planted trees, reducing green cover.</p>
+    </div>
+    <div class="card">
+        <h3>Energy & Gas Wastage</h3>
+        <p>High household electricity and gas usage, no monitoring system, and no rewards for efficiency.</p>
+    </div>
+
+    <h2>Proposed Solutions</h2>
+    <ul>
+        <li><b>App:</b> Citizens log eco-actions; AI verifies them.</li>
+        <li><b>IoT Sensors:</b> Smart bins + smart meters track recycling and energy usage.</li>
+        <li><b>Database:</b> Stores actions, calculates Eco-Score, determines rewards.</li>
+        <li><b>Rewards:</b> Eco-Score unlocks badges, certificates, and points.</li>
+    </ul>
+
+    <h2>Core Eco Actions</h2>
+    <div class="card">
+        <h3>Tree Plantation</h3>
+        <ul>
+            <li>Camera-based species identification.</li>
+            <li>GPS verification.</li>
+            <li>Growth tracking.</li>
+            <li>Unique tree ID.</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3>Plastic Recycling</h3>
+        <ul>
+            <li>Smart bin + weight sensor.</li>
+            <li>Plastic type recognition.</li>
+            <li>Instant receipt.</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3>Electricity & Gas Saving</h3>
+        <ul>
+            <li>Smart meters monitor usage.</li>
+            <li>Usage alerts & graphs.</li>
+            <li>Automatic reward for low consumption.</li>
+        </ul>
+    </div>
+
+    <div class="highlight">
+        <h2>Data Engine & Validation</h2>
+        <ul>
+            <li>Detect fake photos and invalid submissions.</li>
+            <li>Verify GPS & timestamp.</li>
+            <li>Remove duplicates.</li>
+            <li>Predict user patterns for improved accuracy.</li>
+        </ul>
+    </div>
+
+    <h2>System Workflow</h2>
+    <ul>
+        <li>User performs eco-action.</li>
+        <li>App captures photo + GPS + timestamp.</li>
+        <li>AI engine verifies authenticity.</li>
+        <li>Eco-score calculated & shown.</li>
+        <li>Rewards unlocked (badges, certificates, points).</li>
+    </ul>
+
+    <h2>Eco-Score Model</h2>
+    <p>(Tree × 0.35) + (Gas × 0.20) + (Electricity × 0.25) + (Recycling × 200). AI adjusts scores over time.</p>
+
+    <h2>Outcomes</h2>
+    <ul>
+        <li>Real-time monitoring nationwide.</li>
+        <li>Maps & heatmaps for eco-actions.</li>
+        <li>User rewards: certificates, badges, points.</li>
+        <li>National benefits: reduced pollution, increased green cover, efficient energy use.</li>
+    </ul>
+</section>
+
+<!-- Login Section -->
+<section id="login" class="hide">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPass" placeholder="Password">
+    <label><input type="checkbox" id="savePass"> Save Password</label>
+    <button onclick="login()">Login</button>
+    <p class="msg" id="loginMsg"></p>
+    <p><a href="#" onclick="showSection('forgot')">Forgot Password?</a></p>
+</section>
+
+<!-- Signup Section -->
+<section id="signup" class="hide">
+    <h2>Signup</h2>
+    <input type="text" id="signupName" placeholder="Full Name">
+    <input type="email" id="signupEmail" placeholder="Email">
+    <input type="password" id="signupPass" placeholder="Password">
+    <button onclick="signup()">Signup</button>
+    <p class="msg" id="signupMsg"></p>
+</section>
+
+<!-- Forgot Password Section -->
+<section id="forgot" class="hide">
+    <h2>Forgot Password</h2>
+    <input type="email" id="forgotEmail" placeholder="Enter your email">
+    <button onclick="sendCode()">Send Reset Code</button>
+    <input type="text" id="resetCode" placeholder="Enter code received">
+    <input type="password" id="newPass" placeholder="New Password">
+    <button onclick="resetPassword()">Reset Password</button>
+    <p class="msg" id="forgotMsg"></p>
+</section>
+
+<!-- Dashboard Section -->
+<section id="dashboard" class="hide">
+    <h2>User Dashboard</h2>
+    <p>Welcome, <span id="dashName">TrioTonic</span>!</p>
+    <div class="card">
+        <h3>Eco-Actions Simulation</h3>
+        <label>Tree Count</label>
+        <input type="number" id="treeCount" value="0">
+        <label>Gas Saved (units)</label>
+        <input type="number" id="gasCount" value="0">
+        <label>Electricity Saved (units)</label>
+        <input type="number" id="elecCount" value="0">
+        <label>Plastic Recycled (kg)</label>
+        <input type="number" id="recCount" value="0">
+        <button onclick="calculateScore()">Calculate Eco-Score</button>
+        <p>Your Eco-Score: <span id="ecoScore">0</span></p>
+    </div>
+    <button onclick="logout()">Logout</button>
+</section>
+
+<footer>
+    &copy; 2025 Bangladesh Eco-Incentive System
+</footer>
+
+<script>
+// storage
+let users = JSON.parse(localStorage.getItem('users') || '[]');
+let resetCodes = {};
+let currentUser = null;
+
+// predefined demo user
+if(users.length === 0){
+    users.push({
+        name: "TrioTonic",
+        email: "triotonic3@gmail.com",
+        pass: "@triotonic3#3"
+    });
+    localStorage.setItem('users', JSON.stringify(users));
+}
+
+// navigation
+function showSection(id){
+    ['home','login','signup','forgot','dashboard'].forEach(s=>{
+        document.getElementById(s).classList.add('hide');
+    });
+    document.getElementById(id).classList.remove('hide');
+}
+
+// auto-fill saved credentials
+window.onload = function() {
+    let savedEmail = localStorage.getItem("savedEmail");
+    let savedPass = localStorage.getItem("savedPass");
+
+    if(savedEmail && savedPass){
+        document.getElementById("loginEmail").value = savedEmail;
+        document.getElementById("loginPass").value = savedPass;
+        document.getElementById("savePass").checked = true;
+    }
+};
+
+// signup
+function signup(){
+    let name=document.getElementById('signupName').value.trim();
+    let email=document.getElementById('signupEmail').value.trim().toLowerCase();
+    let pass=document.getElementById('signupPass').value.trim();
+    if(!name||!email||!pass){document.getElementById('signupMsg').innerText='All fields required'; return;}
+    if(users.find(u=>u.email===email)){document.getElementById('signupMsg').innerText='Email already registered'; return;}
+    users.push({name,email,pass});
+    localStorage.setItem('users',JSON.stringify(users));
+    document.getElementById('signupMsg').innerText='Signup successful!';
+    document.getElementById('signupName').value=''; document.getElementById('signupEmail').value=''; document.getElementById('signupPass').value='';
+}
+
+// login
+function login(){
+    let email=document.getElementById('loginEmail').value.trim().toLowerCase();
+    let pass=document.getElementById('loginPass').value.trim();
+
+    let u=users.find(u=>u.email===email && u.pass===pass);
+    if(u){
+        currentUser=u;
+        document.getElementById('dashName').innerText="TrioTonic";
+        showSection('dashboard');
+        document.getElementById('loginMsg').innerText="";
+
+        // Save Password
+        if(document.getElementById("savePass").checked){
+            localStorage.setItem("savedEmail", email);
+            localStorage.setItem("savedPass", pass);
+            alert("Your credentials are saved!");
+        } else {
+            localStorage.removeItem("savedEmail");
+            localStorage.removeItem("savedPass");
+        }
+    } 
+    else {document.getElementById('loginMsg').innerText='Invalid email or password';}
+}
+
+// forgot password
+function sendCode(){
+    let email=document.getElementById('forgotEmail').value.trim().toLowerCase();
+    let u=users.find(u=>u.email===email);
+    if(!u){document.getElementById('forgotMsg').innerText='Email not registered'; return;}
+    let code=Math.floor(100000+Math.random()*900000); // 6-digit code
+    resetCodes[email]=code;
+    alert('Reset code sent: '+code); // simulate email
+    document.getElementById('forgotMsg').innerText='Reset code sent to your email';
+}
+
+function resetPassword(){
+    let email=document.getElementById('forgotEmail').value.trim().toLowerCase();
+    let code=document.getElementById('resetCode').value.trim();
+    let newPass=document.getElementById('newPass').value.trim();
+    if(resetCodes[email]!=code){document.getElementById('forgotMsg').innerText='Invalid code'; return;}
+    let u=users.find(u=>u.email===email);
+    if(u){u.pass=newPass; localStorage.setItem('users',JSON.stringify(users)); document.getElementById('forgotMsg').innerText='Password reset successful!';}
+    delete resetCodes[email];
+    document.getElementById('resetCode').value=''; document.getElementById('newPass').value='';
+}
+
+// dashboard
+function calculateScore(){
+    let t=Number(document.getElementById('treeCount').value);
+    let g=Number(document.getElementById('gasCount').value);
+    let e=Number(document.getElementById('elecCount').value);
+    let r=Number(document.getElementById('recCount').value);
+    let score=(t*0.35)+(g*0.20)+(e*0.25)+(r*200);
+    document.getElementById('ecoScore').innerText=score.toFixed(2);
+}
+
+function logout(){
+    currentUser=null;
+    showSection('home');
+}
+</script>
+
+</body>
+</html>
